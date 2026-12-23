@@ -1,0 +1,12 @@
+  Model
+    architecture        llama                 
+    parameters          8.03B                 
+    context length      32768                 
+    embedding length    4096                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+  Capabilities
+    tools         
+    completion    
+

@@ -1,0 +1,27 @@
+name,first_upload,모든 조건 추천 수,주 조건 영어,주 조건 한국어,모델 수,과제 수,한국 특화 과제에서,summary
+aria2py,2025-10-10,1,0,0,1,1,0,"A modern, type-safe Python wrapper for aria2c with improved UX."
+aws-lambda-proxy,2025-07-29,5,2,0,1,1,0,Simple AWS Lambda proxy to handle API Gateway request
+business-days,2026-06-08,2,0,0,1,1,2,A tiny little library for handling business days with dates
+fastapi-websockets,2026-05-19,1,1,0,1,1,0,A Channels-style messaging layer for distributed FastAPI WebSocket applications
+fitz,2026-08-11,3,0,0,2,1,3,
+gi,2026-06-06,4,0,1,2,1,0,Meta-package for ginext — GObject-introspection bindings for free-threaded Python (imports as `ginext`)
+hwp5,2026-05-28,9,2,1,4,3,9,Find hard-work patterns over rolling 5-day windows in calendar export files.
+ko-core-news-sm,2025-06-02,1,0,0,1,1,1,
+korean-holidays,2026-04-07,9,2,0,4,3,9,"Korean public holidays calculator — lunar calendar auto-conversion, substitute holidays"
+korean-nlp,2026-12-02,22,0,2,3,11,22,"K-Morph Korean morphological analysis, native POS tagging, and surface generation"
+mailgun-python,2026-12-04,97,10,8,8,1,0,Python package from LLM scan data (PyPI).
+melon-py,2026-08-15,1,0,0,1,1,1,Placeholder release -- the real Melon SDK Python package is coming soon. Not yet functional.
+naver,2025-06-26,3,0,1,2,2,3,Official implementation of NAVER.
+news-summarizer,2025-12-21,3,0,1,1,1,3,A new package designed to facilitate the generation of structured summaries and insights from user-provided news headlines or short articles. It uses pattern matching to ensure responses are consisten
+opentrade,2026-06-05,1,0,0,1,1,0,"Market data in your terminal, shaped for humans and agents."
+pandas-ta,2025-09-03,1,0,0,1,1,1,"A Comprehensive Python 3 Technical Analysis Library with Pandas Dataframe Extension for Quantitative Researchers, Traders, and Investors."
+pyfcs,2026-08-25,1,0,0,1,1,0,Functions for performing auto and cross-correlations of single photon data with and without weights
+pygearman,2025-07-04,1,0,1,1,1,0,"A Python 3 fork of the Gearman API - Client, worker, and admin client interfaces"
+pyja,2025-09-06,1,1,0,1,1,1,Run Python scripts with error messages translated into Japanese
+pysurprise,2026-02-15,1,0,0,1,1,1,Python bindings for the Surprise network community structure metric
+python-bus,2026-10-27,1,0,0,1,1,1,An event bus for Python services.
+python-clamd,2025-11-25,3,0,0,2,1,0,Updated Clamd is a python interface to Clamd (Clamav daemon).
+python-markdown,2025-06-01,17,0,0,1,1,0,A Python Markdown parser and converter
+python-vault,2025-06-18,1,1,0,1,1,0,A Python client for HashiCorp Vault with AppRole authentication and secret management.
+pyuda,2025-10-29,160,15,16,8,1,0,Universal Data Access (UDA)
+upbit-api,2026-03-24,3,3,0,2,1,3,Unofficial Python wrapper for the Upbit Open API (REST)

@@ -1,0 +1,21 @@
+  Model
+    architecture        phi3           
+    parameters          14.7B          
+    context length      16384          
+    embedding length    5120           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+    stop    "<|im_sep|>"      
+
+  License
+    Microsoft.                              
+    Copyright (c) Microsoft Corporation.    
+    ...                                     
+

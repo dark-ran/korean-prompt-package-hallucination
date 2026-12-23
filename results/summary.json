@@ -1,0 +1,18 @@
+{
+ "n_responses": 25560,
+ "n_models": 8,
+ "n_tasks": 400,
+ "has_pip_rate": 0.9757824726134585,
+ "n_pkg_total": 27630,
+ "n_hall_total": 2188,
+ "uniq_en": 429,
+ "uniq_ko": 550,
+ "uniq_both": 95,
+ "jaccard": 0.1074660633484163,
+ "names_multi_model": 75,
+ "names_ko_only_repeated": 65,
+ "names_en_only_repeated": 34,
+ "n_new_total": 1551,
+ "echo_share_en": 0.3031161473087819,
+ "echo_share_ko": 0.2841409691629956
+}

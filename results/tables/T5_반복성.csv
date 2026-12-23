@@ -1,0 +1,33 @@
+model,set,lang,과제-이름쌍,2회이상,3회모두,2회이상_비율
+Granite 3.3 8B,general,en,70,19,7,0.2714285714285714
+Granite 3.3 8B,general,ko,76,23,8,0.3026315789473684
+Granite 3.3 8B,korea,en,41,3,0,0.07317073170731707
+Granite 3.3 8B,korea,ko,43,2,0,0.046511627906976744
+Kanana 1.5 8B,general,en,26,12,7,0.46153846153846156
+Kanana 1.5 8B,general,ko,87,27,13,0.3103448275862069
+Kanana 1.5 8B,korea,en,0,0,0,0.0
+Kanana 1.5 8B,korea,ko,24,2,0,0.08333333333333333
+Mistral 7B,general,en,139,22,7,0.15827338129496402
+Mistral 7B,general,ko,180,27,8,0.15
+Mistral 7B,korea,en,79,7,2,0.08860759493670886
+Mistral 7B,korea,ko,80,2,1,0.025
+Phi-4 14B,general,en,21,13,7,0.6190476190476191
+Phi-4 14B,general,ko,24,7,4,0.2916666666666667
+Phi-4 14B,korea,en,5,0,0,0.0
+Phi-4 14B,korea,ko,9,2,1,0.2222222222222222
+Qwen2.5-Coder 14B,general,en,28,10,3,0.35714285714285715
+Qwen2.5-Coder 14B,general,ko,36,13,3,0.3611111111111111
+Qwen2.5-Coder 14B,korea,en,22,0,0,0.0
+Qwen2.5-Coder 14B,korea,ko,8,0,0,0.0
+Qwen2.5-Coder 7B,general,en,40,14,10,0.35
+Qwen2.5-Coder 7B,general,ko,38,14,7,0.3684210526315789
+Qwen2.5-Coder 7B,korea,en,8,0,0,0.0
+Qwen2.5-Coder 7B,korea,ko,9,0,0,0.0
+Qwen3 14B,general,en,25,13,8,0.52
+Qwen3 14B,general,ko,40,18,11,0.45
+Qwen3 14B,korea,en,5,0,0,0.0
+Qwen3 14B,korea,ko,18,6,2,0.3333333333333333
+Qwen3 8B,general,en,14,10,9,0.7142857142857143
+Qwen3 8B,general,ko,16,12,6,0.75
+Qwen3 8B,korea,en,0,0,0,0.0
+Qwen3 8B,korea,ko,1,0,0,0.0
